@@ -1,5 +1,3 @@
 Author: Sumit Kumar
+<br>
 Task: Crimson Interactive Porject
-
-Live Link:  
-<!-- (Deploying on vercel, just adding an extra touch) -->
